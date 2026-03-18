@@ -1,0 +1,2 @@
+n,weighted_mean_si,weighted_mean_uncertainty_si,unweighted_mean_si,chi_square,reduced_chi_square,birge_ratio,count_abs_z_gt_1,count_abs_z_gt_2,count_abs_z_gt_3,max_abs_z,most_influential_measurement_id
+9,6.674368162959173e-11,4.603521175061891e-16,6.674337555555558e-11,107.05481847562474,13.381852309453093,3.6581214180851203,7,6,4,6.010205782375112,hust_2018_tos_weighted
